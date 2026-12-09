@@ -1,0 +1,24 @@
+Project 2 - Testing and Image Sizes
+
+Image compression:
+Original: lesson_banner.jpg - 22.54 KB (1012 x 303).
+Compressed: lesson_banner_large.webp - 14.52 KB (1012 x 303).
+Smaller version: lesson_banner_small.webp - 4.71 KB (480 x 144).
+Compression saved 35.6% on the large file, and the small version is 79.1% smaller than the original.
+The home page uses picture so a phone can load the smaller image.
+
+Responsive tests:
+Tested all three pages at 375px, 768px, and 1200px using a browser.
+All 9 page and width combinations had no horizontal overflow.
+All three navigation links go to existing pages and are the same on every page.
+All images loaded and have alt text and responsive sizing.
+On the home page, the three guitar cards change from 3 columns at 1200px, to 2 at 768px, to 1 at 375px.
+On the beginner page, the pictures and the 6 audio controls fit the width at all 3 sizes.
+Verified fix: the media query switches the Grid to 1 column under 600px, which avoids the cards and audio being too wide on a phone.
+
+Audio:
+The six MP3 files are synthesized guitar-like reference notes, one for each open string in standard tuning.
+Each lasts about 5 seconds. They are not recordings of a real guitar and they have no spoken words.
+The beginner page has written audio descriptions instead of a spoken transcript.
+
+Note: The inquiry form uses a mailto link and only opens an email app. It does not store or automatically send a booking. The contact address is the same one from your original site.

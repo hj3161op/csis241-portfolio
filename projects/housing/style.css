@@ -1,0 +1,184 @@
+/* Overall page colors and spacing */
+body {
+    background-color: #a83f46;
+    color: #ffffff;
+    font-family: "Lapture Display", Georgia, serif;
+    line-height: 1.6;
+    margin: 20px;
+    padding: 5px;
+    border: 6px double #292929;
+    border-radius: 15px;
+}
+
+header {
+    background-color: #1c1c1c;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* Navigation links */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 5px 2px;
+    border: 1px solid #efc7c4;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #f9e8e3;
+    color: #861f2d;
+}
+
+nav a:focus {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+}
+
+/* Headed content areas */
+.intro, .home-guide, .filter-section {
+    background-color: #303030;
+    color: #ffffff;
+    border: 2px solid #1c1c1c;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+main a {
+    color: #fff0c9;
+}
+
+.intro a {
+    font-weight: bold;
+}
+
+.filter-section label {
+    display: inline-block;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.filter-section select {
+    padding: 8px;
+    max-width: 100%;
+}
+
+/* House cards: one column on smaller screens */
+.listings-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.listing {
+    background-color: #333333;
+    color: #ffffff;
+    border: 3px solid #1c1c1c;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.listing:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(255, 255, 255, 0.35);
+}
+
+.listing-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+
+.listing-link:focus {
+    outline: 3px solid #fff0c9;
+    outline-offset: -3px;
+}
+
+.listing-img {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid #1c1c1c;
+}
+
+.listing-content {
+    padding: 20px;
+}
+
+.listing-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.3rem;
+}
+
+.listing-content .price {
+    margin: 0 0 10px 0;
+    font-weight: bold;
+    color: #ffdbb0;
+}
+
+.listing-content p {
+    margin: 0;
+}
+
+/* Two columns on tablets, three on wider screens */
+@media (min-width: 768px) {
+    .listings-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 1200px) {
+    .listings-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+/* Mortgage form and visible keyboard focus */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    background-color: #902535;
+    color: #ffffff;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #681923;
+}
+
+button:focus, input:focus, select:focus, main a:focus {
+    outline: 3px solid #fff0c9;
+    outline-offset: 2px;
+}

@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #eaeaea;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+nav {
+    display: block;
+    width: 90%;
+    max-width: 600px;
+    padding: 10px;
+    margin: 0 auto;
+    background-color: lightgray;
+    text-align: center;
+}
+
+nav a {
+    margin: 5px;
+}
+
+.infostyle {
+    text-align: center;
+    border: 3px solid black;
+    background-color: lightgray;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.layout p {
+    border: 3px solid black;
+    padding: 10px;
+    margin: 10px;
+    background-color: lightgray;
+}
+
+.guitargrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.guitarbox {
+    border: 3px solid black;
+    background-color: lightgray;
+    margin: 5px;
+    padding: 10px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+audio {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    margin: 5px auto;
+}
+
+.intro {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+article {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 15px;
+    border: 5px solid #ccc;
+    background-color: #dedede;
+    text-align: center;
+}
+
+.tuning {
+    border: 5px solid #ccc;
+    background-color: #dedede;
+    padding: 15px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+input {
+    max-width: 90%;
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    padding: 5px;
+    margin: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: lightgray;
+    border-top: 3px solid black;
+}
+
+@media(max-width: 800px) {
+    .layout {
+        grid-template-columns: 1fr 1fr;
+    }
+    .guitargrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+    .guitargrid {
+        grid-template-columns: 1fr;
+    }
+    nav {
+        width: 85%;
+    }
+    article {
+        padding: 10px;
+    }
+}

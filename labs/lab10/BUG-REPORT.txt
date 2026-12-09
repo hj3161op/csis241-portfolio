@@ -1,0 +1,28 @@
+COPPERLINE / LAB 10 DEBUG REPORT
+
+BUG 1 — CRASH
+Expected behavior: -- Script runs without errors
+What actually happened (Console): -- Uncaught TypeError
+Cause: -- Looks like a varible is named wrong in the script, console says it is the line lineStatus = "RUNNING";
+Smallest fix: -- const is imutable, has to be let, kind of like python
+Retest result: -- script runs now and actually outputs stuff
+
+BUG 2 — WRONG RESULT
+Expected behavior: -- Accurate %
+What actually happened (Console): -- it shows 125%
+Cause: -- Looks like 48 / 60 is backwards
+Smallest fix: -- could swap the equation so it stops going over 1.25
+Retest result: -- Now it actually shows 80%
+
+PROFICIENT — MANUAL ACCESSIBILITY CHECKS
+Check + how you tested                  Result (pass / issue, with evidence)
+1. Keyboard reachability of the three mode buttons: -- pass, i can tab on all 3
+2. Visible keyboard focus: -- pass, highlights them just fine
+3. Machine diagram alternative text: -- failed, I looked at the element in inspect element, and broke the path
+4. Heading order: -- pass, i believe it is
+
+ADVANCED — CONTROL BUTTON TESTS
+Eco click: expected / actual:
+Standard click: expected / actual:
+Overclock click: expected / actual:
+Switch modes without refreshing: expected / actual:

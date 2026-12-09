@@ -1,0 +1,32 @@
+p {
+    color: blue;
+}
+
+p {
+    color: red;
+}
+
+h2 {
+    color: darkred;
+}
+
+.navbar{
+    background-color: lightgray;
+}
+
+#home {
+    font-family: Cambria, sans-serif;
+}
+
+.table {
+    background-color: grey;
+    line-height: 1.5;
+}
+
+.footerC {
+    font-family: cursive, sans-serif;
+}
+
+.info h2 {
+    color: orange;
+}

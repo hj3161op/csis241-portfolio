@@ -1,0 +1,39 @@
+p {
+    color: red;
+    display: block;
+    padding: 5px;
+}
+
+h2 {
+    color: darkred;
+    text-align: center;
+}
+
+.navbar{
+    background-color: lightgray;
+    padding: 1px;
+    text-align: center;
+    width: 100%;
+    display: inline-block;
+}
+
+#home {
+    font-family: Cambria, sans-serif;
+}
+
+.table {
+    background-color: grey;
+    line-height: 1.5;
+    border: 5px solid black;
+    margin: 0 auto;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.footerC {
+    font-family: cursive, sans-serif;
+}
+
+.info h2 {
+    color: orange;
+}

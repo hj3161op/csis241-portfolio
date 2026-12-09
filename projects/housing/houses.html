@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Available Homes | MSUM Realty</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="javascript.js" defer></script>
+</head>
+<body>
+	<header>
+		<h1 id="company-name">MSUM Realty</h1>
+		<nav aria-label="Main navigation">
+			<a href="home.html">Home</a> |
+			<a href="houses.html">Available Homes</a> |
+			<a href="mortg.html">Mortgage Calculator</a>
+		</nav>
+	</header>
+
+    <main>
+        <section class="filter-section" aria-labelledby="filter-heading">
+            <h2 id="filter-heading">Find a home</h2>
+            <p>Choose a maximum price and minimum number of bedrooms to narrow the listings.</p>
+            <label for="max-price">Maximum price:</label>
+            <select id="max-price">
+                <option value="0">Any price</option>
+                <option value="250000">$250,000</option>
+                <option value="500000">$500,000</option>
+                <option value="1000000">$1,000,000</option>
+                <option value="3000000">$3,000,000</option>
+            </select>
+            <label for="min-beds">Minimum bedrooms:</label>
+            <select id="min-beds">
+                <option value="0">Any number</option>
+                <option value="2">2 bedrooms</option>
+                <option value="3">3 bedrooms</option>
+                <option value="4">4 bedrooms</option>
+                <option value="6">6 bedrooms</option>
+            </select>
+        </section>
+        <section aria-labelledby="listings-heading">
+            <h2 id="listings-heading">Available homes</h2>
+            <p>Select a home to estimate its mortgage payment.</p>
+            <div class="listings-grid">
+		<article class="listing" data-type="cottage" data-price="325000" data-beds="2">
+			<a href="mortg.html?name=Red+Door+Coastal+Cottage&price=325000&beds=2&baths=1&sqft=1100&img=Images/cottage.jpg" class="listing-link">
+				<img src="Images/cottage.jpg" alt="Whitewashed stone cottage with bright red doors and window trim on a grassy field" class="listing-img">
+				<div class="listing-content">
+					<h3>Red Door Coastal Cottage</h3>
+					<p class="price">$325,000 | 2 Bed | 1 Bath | 1,100 sq. ft.</p>
+					<p>A charming whitewashed stone cottage featuring bright red doors and window trim, set on a breezy, open grassy lot.</p>
+				</div>
+			</a>
+		</article>
+
+		<article class="listing" data-type="european" data-price="1150000" data-beds="4">
+			<a href="mortg.html?name=Provence+Stone+Villa&price=1150000&beds=4&baths=3.5&sqft=3400&img=Images/european.jpg" class="listing-link">
+				<img src="Images/european.jpg" alt="European stone villa with a pitched slate roof, arched entryway, and mountain backdrop" class="listing-img">
+				<div class="listing-content">
+					<h3>Provence Stone Villa</h3>
+					<p class="price">$1,150,000 | 4 Bed | 3.5 Bath | 3,400 sq. ft.</p>
+					<p>A European-style stone estate with a steep pitched slate roof, arched entryway, and scenic mountain views.</p>
+				</div>
+			</a>
+		</article>
+
+		<article class="listing" data-type="haunted" data-price="185000" data-beds="6">
+			<a href="mortg.html?name=Evershade+Manor&price=185000&beds=6&baths=3&sqft=4800&img=Images/haunted_house.jpg" class="listing-link">
+				<img src="Images/haunted_house.jpg" alt="Eerie green Victorian mansion surrounded by dark woods at night" class="listing-img">
+				<div class="listing-content">
+					<h3>Evershade Manor</h3>
+					<p class="price">$185,000 | 6 Bed | 3 Bath | 4,800 sq. ft.</p>
+					<p>A sprawling, eerie green Victorian mansion nestled in the woods. Includes a grand foyer, portrait gallery, and plenty of unexplained nighttime drafts.</p>
+				</div>
+			</a>
+		</article>
+
+		<article class="listing" data-type="lakehouse" data-price="890000" data-beds="4">
+			<a href="mortg.html?name=Timber+Creek+Lakehouse&price=890000&beds=4&baths=3&sqft=2950&img=Images/lakehouse.jpg" class="listing-link">
+				<img src="Images/lakehouse.jpg" alt="Multi-level rustic timber lakehouse surrounded by autumn trees" class="listing-img">
+				<div class="listing-content">
+					<h3>Timber Creek Lakehouse</h3>
+					<p class="price">$890,000 | 4 Bed | 3 Bath | 2,950 sq. ft.</p>
+					<p>A multi-level rustic log and timber lodge surrounded by autumn pines, complete with wrap-around viewing decks right on the water.</p>
+				</div>
+			</a>
+		</article>
+
+		<article class="listing" data-type="mansion" data-price="3450000" data-beds="6">
+			<a href="mortg.html?name=Crestview+Modern+Estate&price=3450000&beds=6&baths=6.5&sqft=7200&img=Images/mansion.jpg" class="listing-link">
+				<img src="Images/mansion.jpg" alt="Modern white stucco mansion with warm wood accents and illuminated garage at sunset" class="listing-img">
+				<div class="listing-content">
+					<h3>Crestview Modern Estate</h3>
+					<p class="price">$3,450,000 | 6 Bed | 6.5 Bath | 7,200 sq. ft.</p>
+					<p>A striking contemporary mansion with clean white stucco, warm wood soffits, a multi-car illuminated garage, and sweeping sunset views.</p>
+				</div>
+			</a>
+		</article>
+
+		<article class="listing" data-type="penthouse" data-price="2750000" data-beds="3">
+			<a href="mortg.html?name=The+Horizon+Sky+Penthouse&price=2750000&beds=3&baths=3.5&sqft=3600&img=Images/penthouse.jpg" class="listing-link">
+				<img src="Images/penthouse.jpg" alt="Modern glass penthouse with a cantilevered rooftop infinity pool overlooking a city skyline" class="listing-img">
+				<div class="listing-content">
+					<h3>The Horizon Sky Penthouse</h3>
+					<p class="price">$2,750,000 | 3 Bed | 3.5 Bath | 3,600 sq. ft.</p>
+					<p>A cantilevered modern luxury penthouse overlooking the city skyline, featuring wrap-around glass walls and a private rooftop infinity pool.</p>
+				</div>
+			</a>
+		</article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

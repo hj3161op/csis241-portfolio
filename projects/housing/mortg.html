@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<script src="javascript.js" defer></script>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Mortgage Calculator | MSUM Realty</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<header>
+		<h1 id="company-name">MSUM Realty</h1>
+		<nav aria-label="Main navigation">
+			<a href="home.html">Home</a> |
+			<a href="houses.html">Available Homes</a> |
+			<a href="mortg.html">Mortgage Calculator</a>
+		</nav>
+	</header>
+
+    <main>
+    <section aria-labelledby="calculator-heading">
+    <h2 id="calculator-heading">Mortgage Calculator</h2>
+    <p>Choose a home from the listings or enter a home price below.</p>
+	<form id="mortgage-form">
+		<!-- Imported data from listings in houses.html -->
+		 <!-- Reads from URL after ?-->
+		<label for="home-name">Home Name:</label>
+		<input type="text" id="home-name" name="home-name">
+		
+		<label for="home-price">Home Price ($):</label>
+		<input type="number" id="home-price" name="home-price" min="1" step="0.01" required>
+
+		<label for="down-payment">Down Payment ($):</label>
+		<input type="number" id="down-payment" name="down-payment" min="0" step="0.01" required>
+
+		<label for="interest-rate">Interest Rate (%):</label>
+		<input type="number" step="0.01" min="0" id="interest-rate" name="interest-rate" required>
+
+		<label for="loan-term">Loan Term (years):</label>
+		<input type="number" id="loan-term" name="loan-term" min="1" step="1" required>
+
+		<button type="submit">Calculate</button>
+	</form>
+	<p id="monthly-payment" role="status"></p>
+    </section>
+        <p><a href="houses.html">Return to available homes</a>.</p>
+    </main>
+</body>
+</html>

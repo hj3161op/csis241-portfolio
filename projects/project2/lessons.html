@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Guitar Lessons</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="project2.css">
+</head>
+<body>
+<header>
+    <h1 id="lessons">Lesson Section</h1>
+    <nav aria-label="Main navigation">
+        <a href="project2.html">Guitar Information |</a>
+        <a href="beginners.html">For Beginners |</a>
+        <a href="lessons.html">Book a Lesson</a>
+    </nav>
+</header>
+
+<main>
+    <section class="infostyle">
+        <p><strong>Welcome to the Lesson Section!</strong></p>
+        <p>Here you can book a lesson with one of our experienced instructors.</p>
+    </section>
+
+    <section>
+        <h2>What can you learn?</h2>
+        <p>Beginner lessons can go over tuning, basic chords, and strumming. Intermediate lessons are for people who already know some chords but want to learn more songs or improve their playing. Advanced lessons can work on more difficult techniques and scales.</p>
+        <p>If you are just starting out, I would recommend a beginner lesson so you have time to learn the basics without rushing.</p>
+    </section>
+
+    <section>
+        <h2>Ask about a lesson</h2>
+        <p>Choose your lesson level and enter your information below. This uses your email app to send the inquiry, so it does not book a lesson automatically.</p>
+        <form action="mailto:info@guitarlessons.com" method="post" enctype="text/plain">
+            <p><label for="lesson">Lesson type:</label></p>
+            <input type="text" id="lesson" name="lesson" list="lesson-options" placeholder="Select a lesson" required>
+            <datalist id="lesson-options">
+                <option value="Beginner Guitar Lessons">
+                <option value="Intermediate Guitar Lessons">
+                <option value="Advanced Guitar Lessons">
+            </datalist>
+            <p><label for="name">Your name:</label></p>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            <p><label for="email">Your email:</label></p>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            <p><button type="submit">Send Inquiry</button></p>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>Contact us at: <a href="mailto:info@guitarlessons.com">info@guitarlessons.com</a></p>
+    <p>Created by Jacob Hoyum</p>
+</footer>
+</body>
+</html>

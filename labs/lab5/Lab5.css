@@ -1,0 +1,43 @@
+#about {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+#about {
+    grid-column: span 2;
+}
+
+.navbar :hover {
+    background-color: red;
+    color: white;
+}
+
+.navbar :focus {
+    outline: 2px solid red;
+}
+
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    margin-right: 10px;
+}
+
+input {
+    padding: 5px;
+}
+
+button {
+    margin-left: 5px;
+}
+
+table {
+    background-color: rgb(217, 217, 217);
+}
+
+table:hover {
+    background-color: #636363;
+}
